@@ -2,7 +2,7 @@ It is possible to build the Pride in London app locally if you so desire - just 
 However, if you wish to skip this process you can just download a build from Hockeyapp or Fabric. 
 
 # Alpha or Beta build? 
-## Alpha
+### Alpha
 Whenever a commit is made to a branch in GitHub, a new alpha build is kicked off. It will use the branch that was committed to, which means it won’t include code from other branches which are yet to be merged to master.
 
 Make sure to check the version release notes to see if the Alpha contains the branch you are looking to test. 
