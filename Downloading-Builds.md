@@ -31,7 +31,7 @@ Once again, the first step is to get an invite to Fabric. Post in the Pride Slac
 
 You don’t need to install the Fabric app unless you wish to view event data on your device. 
 
-To install build versions you need to be ‘invited’ to test that build. You can do this yourself by doing the following:
+To install build versions you need to be ‘invited’ to test that version. You can do this yourself by doing the following:
 * Login to www.fabric.io
 * Choose the app version you want from the “Select App” button (at the top of the left toolbar, to the right of the dashboard button)
 * Select “Beta” (under the “Tools” section in the toolbar)
