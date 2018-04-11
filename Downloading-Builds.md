@@ -42,3 +42,5 @@ To install build versions you need to be ‘invited’ to test that build. You c
 You will then be sent an email inviting you to test that version of the app. Open the email on your device. It will ask you to download and install the “Beta by Crashlytics” app - do this, then continue into the app (confirming your username along the way).
 
 Now you can test the versions of the app you have an invite for! Open the Alpha/Beta app from the dashboard and you should see a Download button. Below the Release Notes it should show “Previous Versions” - again it will only include versions you have been invited to test. 
+
+If you wish to automatically receive an invite for every build, you can join the “Badgers” group in Fabric - if you are unable to join yourself, post in the Pride channel and a Fabric admin can add you.
