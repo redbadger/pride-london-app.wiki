@@ -16,14 +16,9 @@ When you pick up a pull request for testing, please change the label from “rea
 * Merge and close the pull request.
 * Once the pull request is merged and the app rebuilds successfully, smoke test the changes on the master branch to ensure integration has gone smoothly. 
 
-## Hockeyapp
-You will need to be invited to [Hockeyapp](https://www.hockeyapp.net) to get access to Alpha and Beta builds for Android and iOS. You can request this in the Pride Slack channel.
-
-Whenever a commit is made to a branch on GitHub, a new alpha containing that branch is rebuilt on Hockeyapp. 
-
-Once the pull request for a branch is merged to master, a new beta is built using the latest version of master. 
-
-NOTE: This can lead to some confusion - make sure to check the alpha release notes to check it contains the branch you wish to test. 
+## Hockeyapp / Fabric (Crashlytics)
+You can use either [Hockeyapp](www.hockeyapp.net) or [Fabric](www.fabric.io) to get access to Alpha/Beta builds for Android and iOS. Request access to these services in the Pride Slack channel. 
+See the [Downloading Builds](Downloading-Builds) wiki page for more information.
 
 ## BrowserStack
 [BrowserStack](https://www.browserstack.com/) is a useful testing tool because it allows you to remotely test on physical devices. 
