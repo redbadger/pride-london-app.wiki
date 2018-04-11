@@ -18,6 +18,7 @@ When you pick up a pull request for testing, please change the label from “rea
 
 ## Hockeyapp / Fabric (Crashlytics)
 You can use either [Hockeyapp](www.hockeyapp.net) or [Fabric](www.fabric.io) to get access to Alpha/Beta builds for Android and iOS. Request access to these services in the Pride Slack channel. 
+
 See the [Downloading Builds](Downloading-Builds) wiki page for more information.
 
 ## BrowserStack
