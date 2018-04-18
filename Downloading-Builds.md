@@ -22,8 +22,6 @@ The first step to using HockeyApp is to get yourself an invite. Post in the Prid
 
 Now you can access alpha / beta builds. Android allows you to install previous versions of both - unfortunately, iOS only allows you to install the latest version. Additionally, before you can install an iOS build the UDID for the device will need to be accepted by a HockeyApp admin.
 
-If you need a build to upload to BrowserStack,  it is also possible to download the .apk/.ipa installers directly from the HockeyApp website (open the desired app from the Dashboard and click “Download”). Unfortunately you can only get the latest versions this way. 
-
 # Fabric (Crashlytics)
 Fabric (more specifically Crashlytics) allows you to download previous versions of the app for both Android and iOS. 
 
@@ -44,3 +42,18 @@ You will then be sent an email inviting you to test that version of the app. Ope
 Now you can test the versions of the app you have an invite for! Open the Alpha/Beta app from the dashboard and you should see a Download button. Below the Release Notes it should show “Previous Versions” - again it will only include versions you have been invited to test. 
 
 If you wish to automatically receive an invite for every build, you can join the “Badgers” group in Fabric - if you are unable to join yourself, post in the Pride channel and a Fabric admin can add you.
+
+# Downloading a build for upload to BrowserStack
+If you need a build to upload to BrowserStack,  it is possible to download the .apk/.ipa installers directly from the HockeyApp website (open the desired app from the Dashboard and click “Download”). Unfortunately downloads from the HockeyApp website are limited to the latest version of Alpha/Beta builds. 
+
+Currently, the simplest way to acquire the desired build is to use CircleCI (post in the Pride slack channel if you need access). 
+
+* Make sure you are viewing All branches/All builds
+* Look through the list of _successful_ builds for the latest one that contains the branch you wish to test 
+  * There will be multiple builds for each commit, you are looking for the ones labeled “alpha-android” or “alpha-ios” (this is found in the column to the right of the commit information)
+* Click on the desired build for your platform
+* Open the Artefacts tab, then click on the dropdowns that appear until you see the .apk/.ipa. Click on it to download. 
+  * Android:
+    * Container/home/circleci/project/android/app/build/outputs/apk/alpha/release/
+  * iOS:
+    * Container/distiller/project/output/gym/
