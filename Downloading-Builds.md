@@ -48,12 +48,20 @@ If you need a build to upload to BrowserStack,  it is possible to download the .
 
 Currently, the simplest way to acquire the desired build is to use CircleCI (post in the Pride slack channel if you need access). 
 
-* Make sure you are viewing All branches/All builds
-* Look through the list of _successful_ builds for the latest one that contains the branch you wish to test 
-  * There will be multiple builds for each commit, you are looking for the ones labeled “alpha-android” or “alpha-ios” (this is found in the column to the right of the commit information)
-* Click on the desired build for your platform
+If the branch Pull Request is still open:
+
+* On the PR page, open the checks section (at the bottom)
+* Click on the Details for alpha-android/alpha-ios
 * Open the Artefacts tab, then click on the dropdowns that appear until you see the .apk/.ipa. Click on it to download. 
   * Android:
     * Container/home/circleci/project/android/app/build/outputs/apk/alpha/release/
   * iOS:
     * Container/distiller/project/output/gym/
+
+If the branch Pull Request has been merged already:
+
+* Make sure you are viewing All branches/All builds on CircleCI
+* Look through the list of successful builds for the latest one that contains the branch you wish to test 
+  * There will be multiple builds for each commit, you are looking for the ones labeled “alpha-android” or “alpha-ios” (this is found in the column to the right of the commit information)
+* Find the installer in the Artefacts tab (see above)
+
