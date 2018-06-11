@@ -101,7 +101,6 @@ It is important that users have a pleasant experience using the London Pride app
 
 We want to focus on the following: 
 * Increase the font size in your phone settings as large as you can (at least 200%) and view the app and check that any text is affected by this change of setting and is still legible. 
-* Rotate the device to landscape orientation and check that content and text is rotated accordingly and can be viewed easily.
 * Enable the text-to-voice function and tap on content in the app. 
   * All non-text content should have a text alternative that describes the information provided by the content, as long as it serves a purpose. If an image is purely decorative then it should not be read out. 
   * Images that are informative or functional should have correct alternative text e.g. an indication that this is an external link etc. 
